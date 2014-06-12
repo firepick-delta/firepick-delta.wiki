@@ -1,10 +1,8 @@
 ![FirePick logo](http://upload.wikimedia.org/wikipedia/commons/4/44/Firepick-logo.jpg)
 
-With software built using the world's best IDE, **IntelliJ IDEA**, made by <img src="https://www.jetbrains.com/img/newdesign/jb_logo_color.gif">
-
 [[Danger! Read me now!]]
 ***
-### Welcome to the FirePick wiki!
+### Welcome to the FirePick Delta wiki!
 
 Although It is quite easy today for a maker to create individual printed circuit boards (PCBs) with the help of services such as OSHPark, it is not so easy to assemble small batches (5-100) of PCBs.  Hand assembly is quite time consuming and production efficiencies of commercial PCB assembly services require a substantial cash commitment for small production runs (250 PCBs). Since makers are manufacturers themselves, it makes sense to look at ways of extending the manufacturing capabilities of makers by providing them with tools that reduce the costs of small batch PCB assembly. A major cost of PCB assembly is "pick and place," which is the process of picking up a surface mounted technology (SMT) component and placing it on a PCB. High-end PnP machines cost $75,000, used. What is needed is an affordable PnP machine for small batch assembly.
 
@@ -19,8 +17,6 @@ Cheers,
 
 
 ### Building FirePick <a href="https://github.com/firepick1/FirePick/wiki/.index">...</a>
-* [FirePick I (Raspberry Pi, TinyG)](wiki/FIREPICK.1) (Karl)
-* [FirePick II (BeagleBone Black, PNPcape, Pixy)](wiki/FIREPICK.2) (Dayton)
 * [FirePick Delta (Raspberry Pi, Marlin/RAMPS)](wiki/FIREPICK.delta) (Neil)
 
 ### [Navigate the Wiki](wiki/Index)
@@ -29,5 +25,3 @@ The Wiki relies heavily on [part identifiers](http://www.firepick.org/parts/iden
 ### Contribute to FirePick
 We welcome your contribution of software/hardware designs. Collaborative and shared resources are stored here on GitHub or on [WikiMedia Commons](http://commons.wikimedia.org/wiki/Main_Page)
 
-### News
-* [The latest news](wiki/News)
