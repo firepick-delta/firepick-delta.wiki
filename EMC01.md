@@ -1,5 +1,6 @@
-### Motion Controller Board 3-Axis
 <a href="https://github.com/firepick1/FirePick/wiki/Status"><img src="https://github.com/firepick1/FirePick/wiki/planned.png"></a>
+
+### Motion Controller Board 3-Axis
 
 ##### Finished
 
@@ -19,4 +20,7 @@
 * Connector for tools
 * Connector for End Effector 
 
+
+### Team
+ * Dayton Pid
 
