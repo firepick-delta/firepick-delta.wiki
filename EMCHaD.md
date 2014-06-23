@@ -1,6 +1,17 @@
 <a href="https://github.com/firepick1/FirePick/wiki/Status"><img src="https://github.com/firepick1/FirePick/wiki/prototype.png"></a>
 
-#### Motion Controller Board [[Team-Hack-a-Day-2014]]
+#### 4-Axis Motion Controller Board [[Team-Hack-a-Day-2014]]
+
+* **Power Input:** +(TBD)V via TBD connector
+* **On Board Power:** +5.5V, +3.3V, GND
+* **Stepper Output:** 3x 12V @ 7-10A
+* **Limit Switch Input:** 3x, Normally Open
+* **Moduler tool head connector:** 1x 16-pin 0.1" 2-row male, rectangular connector
+* **Raspberry Pi GPIO:** 1x 26-pin 2-row GPIO connector for flat cable connecdtion to Raspberry Pi
+* **Dimensions:** 1x hexagonal TBD
+* **LCD display/button/encoder connector:** 1x 16-pin 0.1" female 2-row rectangular connector
+* **Camera pass-through:** 1x 15-pin FFC from RasPi camera, and HDMI connector (goes to end-effector)
+* **End effector connector:** 1x 6-pin Molex Microfit right-angle
 
 #### Design Considerations
 Our main reasons for going with a custom board (over something commercially available like a RAMPS 1.4) are as follows:
@@ -17,4 +28,3 @@ For more information, see [newsgroup discusssion](https://groups.google.com/foru
 #### Bill of Materials <a href='http://165.225.149.255:8080/firebom/rest/build?url=https%3A%2F%2Fgithub.com%2Ffirepick1%2Ffirepick-delta%2Fwiki%2FEMC01&x=0&y=0'><img src='http://upload.wikimedia.org/wikipedia/commons/4/45/FireBOM.JPG' height=20px/></a>
 > **@Requires**
 > * http://www.digikey.com/product-detail/en/AT90USB1287-AU/AT90USB1287-AU-ND/1010019
-
