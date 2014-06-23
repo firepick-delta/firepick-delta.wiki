@@ -20,7 +20,7 @@
 * Connector for tools
 * Connector for End Effector 
 
-### BOM
+### BOM<a href='http://165.225.149.255:8080/firebom/rest/build?url=https%3A%2F%2Fgithub.com%2Ffirepick1%2Ffirepick-delta%2Fwiki%2FEMC01&x=0&y=0'><img src='http://upload.wikimedia.org/wikipedia/commons/4/45/FireBOM.JPG' height=20px/></a>
 > **@Requires**
 > * http://www.digikey.com/product-detail/en/AT90USB1287-AU/AT90USB1287-AU-ND/1010019
 
