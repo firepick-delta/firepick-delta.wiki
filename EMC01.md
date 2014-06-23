@@ -22,7 +22,7 @@
 
 ### BOM
 > **@Requires**
-> http://www.digikey.com/product-detail/en/AT90USB1287-AU/AT90USB1287-AU-ND/1010019
+> * http://www.digikey.com/product-detail/en/AT90USB1287-AU/AT90USB1287-AU-ND/1010019
 
 
 ### Team
