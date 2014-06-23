@@ -2,6 +2,7 @@
  * http://hackaday.io/project/963-%24300-Pick-and-Place-%2F-3D-printer
 
 #### Milestones
+NOTE: Items in BOLD are hard deadlines.  Non-bolded items are the proposed dates for getting various log entries made by. 
 * 4/28/2014 - **Contest begins**
 * 5/05/2014 - HaD Log Entry - Introduction
 * 5/12/2014 - HaD Log Entry - Delta mechanism design and Frame construction
