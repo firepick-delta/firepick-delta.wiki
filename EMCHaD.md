@@ -13,6 +13,9 @@
 * **Camera pass-through:** 1x 15-pin FFC from RasPi camera, and HDMI connector (goes to end-effector)
 * **End effector connector:** 1x 6-pin Molex Microfit right-angle
 
+![](http://i1196.photobucket.com/albums/aa409/FlyingLotus1983/FirePickDeltaElectronicsBlockDiagram_zpsaf916142.png)
+NOTE: This image may be outdated.  The drawing lives at  (may only be viewable and editable by FirePick Delta core team members)
+
 #### Design Considerations
 Our main reasons for going with a custom board (over something commercially available like a RAMPS 1.4) are as follows:
 * **Quality control:**  A lot of cheaper Chinese boards have major issues.  I've dealt with this first-hand have over $150 worth of dead Melzi boards sitting in my lab that are trashed.  By making them ourselves, we can control the parts that are going onto the boards, rather than relying on whatever the manufacturer decided to use, parts-wise and pcb-wise.
