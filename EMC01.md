@@ -22,5 +22,8 @@
 
 
 ### Team
- * Dayton Pid
+ * Neil Jansen - Requirements
+ * Christian Lerche - Engineering
+ * Dayton Pid - Engineering
+ * Karl Lew - Gopher
 
