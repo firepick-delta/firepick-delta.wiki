@@ -1,5 +1,41 @@
 #### Objective
+ * http://hackaday.io/prize
+ * http://hackaday.io/prize/mission
+ * http://hackaday.io/prize/judges
+
+NOTE: Per HaD Contest Rules, Section 8, iii: > Each member of the team is responsible for ensuring the compliance of the team with these Official Rules, including the compliance of any and all Project Content with these Official Rules regardless of which member creates or submits it.
+
+Any and all members of Team FirePick Hackaday 2014 should read the full rules and objectives above!
+
+#### Our Entry (FirePick Delta - the $300 Pick and Place / 3D Printer)
  * http://hackaday.io/project/963-%24300-Pick-and-Place-%2F-3D-printer
+
+#### Rules
+ * http://hackaday.io/prize/details
+ * http://hackaday.io/prize/rules-en
+
+NOTE: If you are on the HaD FirePick Team, PLEASE read the entire rules and understand them (Ask Neil Jansen if you have any questions or concerns).
+
+#### Prize
+http://hackaday.io/prize/rewards
+
+* **Grand Prize** is a trip into space on a carrier of your choice. Or, a cash option of $196,418. 
+* **2nd Place** - A Milling Machine ($10,000 cash option)
+* **3rd Place** - Top Grade 3D Printer ($10,000 cash option)
+* **4th Place** - Travel to Akihabara electronics distric, Japan ($5,000 cash option)
+* **5th Place** - Team Skydiving ($5,000 cash option)
+* **Top 50 Entries** - Grab Bag of electronics and components ($1000 approximate value each)
+* **Hundreds More** - Shirts, posters, patches, and other swag
+
+Our prize strategy is as follows:
+* We are obviously aiming at the grand prize :)  We can do it if we work as a cohesive team.
+* Since we are a team, we will not elect to take the prizes.  Instead, we will take the cash.
+* Per the rules, section 8, iv: > If a Project submitted by a team of Participants is awarded a prize, such prize will be awarded to the Team Captain. It is up to the Team Captain to decide how to allocate the prize.
+Neil Jansen is the official team captain (he created the HaD entry and is the FirePick Delta lead designer).  Neil will be the person responsible for deciding how the prize money gets allocated or spent.
+* The current plan for prize money is as follows.  Neil is going to use a large portion of the prize money to start a company that will build and sell FirePick machines and kits.  Also, some of the money will be given to the FirePick Delta HaD team members for their hard work.  The amount(s) to be given is yet to be decided; it will be based on the amount of work each team member does, and also which place/prize we win.
+
+#### Responsibilities
+Ultimately, the designated "Team Captain" for FirePick Delta is Neil Jansen.
 
 #### Milestones
 NOTE: Items in BOLD are hard deadlines.  Non-bolded items are the proposed dates for getting various log entries made by. 
@@ -34,3 +70,5 @@ NOTE: Items in BOLD are hard deadlines.  Non-bolded items are the proposed dates
  * [[Karl Lew]] Software Lead
  * [[Dayton Pid]] Engineering 
  * [[Christian Lerche]] Engineering 
+
+NOTE: If you are not listed on the Hackaday project page (), then you are not on the team.  Also, be aware that per Rules, Section 8, i: > After September 29, 2014, the membership of a team may not be changed.
