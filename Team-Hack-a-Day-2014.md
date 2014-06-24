@@ -38,11 +38,8 @@ Our prize strategy is as follows:
 * Neil Jansen is the official team captain (he created the HaD entry and is the FirePick Delta lead designer).  Neil will be the person responsible for deciding how the prize money gets allocated or spent.
 * The current plan for prize money is as follows.  Neil is going to use a large portion of the prize money to start a company that will build and sell FirePick machines and kits.  Also, some of the money will be given to the FirePick Delta HaD team members for their hard work.  The amount(s) to be given is yet to be decided; it will be based on the amount of work each team member does, and also which place/prize we win.
 
-#### Responsibilities
-Ultimately, the designated "Team Captain" for FirePick Delta is Neil Jansen.
-
 #### Milestones
-NOTE: Items in BOLD are hard deadlines.  Non-bolded items are the proposed dates for getting various log entries made by. 
+NOTE: Items in **BOLD **are hard deadlines.  Non-bolded items are the proposed dates for getting various log entries made by. 
 * 4/28/2014 - **Contest begins**
 * 5/05/2014 - HaD Log Entry - Introduction
 * 5/12/2014 - HaD Log Entry - Delta mechanism design and Frame construction
@@ -70,10 +67,13 @@ NOTE: Items in BOLD are hard deadlines.  Non-bolded items are the proposed dates
 * TBD - Reflow via custom ATC head
 
 ### Team
- * [[Neil Jansen]] Project Lead
+ * [[Neil Jansen]] Official Team Captain.  FirePick Delta Project Lead
  * [[Karl Lew]] Software Lead
  * [[Dayton Pid]] Engineering 
  * [[Christian Lerche]] Engineering 
 
-NOTE: If you are not listed on the Hackaday project page (), then you are not on the team.  Also, be aware that per Rules, Section 8, i: 
+NOTE: If you are not listed on the Hackaday project page -- [link](hackaday.io/project/963-%24300-Pick-and-Place-%2F-3D-printer), then you are not on the team.  Also, be aware that per Rules, Section 8, i: 
 > After September 29, 2014, the membership of a team may not be changed.
+
+#### Contact Info
+Please direct any questions or concerns to njansen1 at gmail dot com for team-related issues, or to jasmine at hackaday dot com for Hackaday Contest related issues.
