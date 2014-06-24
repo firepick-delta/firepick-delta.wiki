@@ -6,7 +6,7 @@
 NOTE: Per HaD Contest Rules, Section 8, iii:
 > Each member of the team is responsible for ensuring the compliance of the team with these Official Rules, including the compliance of any and all Project Content with these Official Rules regardless of which member creates or submits it.
 
-Any and all members of Team FirePick Hackaday 2014 should read the full rules and objectives above!
+Any and all members of Team FirePick Hackaday 2014 should read the full rules and objectives that are linked on this page!
 
 #### Our Entry (FirePick Delta - the $300 Pick and Place / 3D Printer)
  * http://hackaday.io/project/963-%24300-Pick-and-Place-%2F-3D-printer
