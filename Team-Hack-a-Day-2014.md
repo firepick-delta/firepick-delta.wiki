@@ -32,8 +32,10 @@ Our prize strategy is as follows:
 * We are obviously aiming at the grand prize :)  We can do it if we work as a cohesive team.
 * Since we are a team, we will not elect to take the prizes.  Instead, we will take the cash.
 * Per the rules, section 8, iv: 
+
 > If a Project submitted by a team of Participants is awarded a prize, such prize will be awarded to the Team Captain. It is up to the Team Captain to decide how to allocate the prize.
 Neil Jansen is the official team captain (he created the HaD entry and is the FirePick Delta lead designer).  Neil will be the person responsible for deciding how the prize money gets allocated or spent.
+
 * The current plan for prize money is as follows.  Neil is going to use a large portion of the prize money to start a company that will build and sell FirePick machines and kits.  Also, some of the money will be given to the FirePick Delta HaD team members for their hard work.  The amount(s) to be given is yet to be decided; it will be based on the amount of work each team member does, and also which place/prize we win.
 
 #### Responsibilities
