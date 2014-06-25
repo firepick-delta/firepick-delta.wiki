@@ -7,16 +7,15 @@ https://docs.google.com/spreadsheets/d/1C8N2AF3YvxBIjGV2p9kEHpT_lvgWlrrlwfGayoD3
 
 #### 4-Axis Motion Controller Board [[Team-Hack-a-Day-2014]]
 
-* **Power Input:** +(TBD)V via TBD connector
-* **On Board Power:** +5.5V, +3.3V, GND
-* **Stepper Output:** 3x 12V @ 7-10A
-* **Limit Switch Input:** 3x, Normally Open
-* **Moduler tool head connector:** 1x 16-pin 0.1" 2-row male, rectangular connector
-* **Raspberry Pi GPIO:** 1x 26-pin 2-row GPIO connector for flat cable connecdtion to Raspberry Pi
-* **Dimensions:** 1x hexagonal TBD
+* **Power Input:** +12V via 6-pin PCI-Express receptacle
+* **On Board Power:** +5.0V, +3.3V, GND
+* **Limit Switch Input:** 3x, optical endstop TCST2013 or equivalent
+* **Modular tool head connector:** 4x 16-pin 0.1" 2-row male, rectangular connector
+* **Raspberry Pi GPIO:** 1x 26-pin 2-row GPIO connector for flat cable connection to Raspberry Pi
+* **Dimensions:** TBD
 * **LCD display/button/encoder connector:** 1x 16-pin 0.1" female 2-row rectangular connector
 * **Camera pass-through:** 1x 15-pin FFC from RasPi camera, and HDMI connector (goes to end-effector)
-* **End effector connector:** 1x 6-pin Molex Microfit right-angle
+* **End effector connector:** 1x USB "A" connector, for connecton to USB Micro B cable (physical interface is I2C)
 
 ![](http://i1196.photobucket.com/albums/aa409/FlyingLotus1983/FirePickDeltaElectronicsBlockDiagram_zpsaf916142.png)
 NOTE: This image may be outdated.  The drawing lives at  (may only be viewable and editable by FirePick Delta core team members)
@@ -35,4 +34,4 @@ For more information, see [newsgroup discusssion](https://groups.google.com/foru
 
 #### Bill of Materials <a href='http://165.225.149.255:8080/firebom/rest/build?url=https%3A%2F%2Fgithub.com%2Ffirepick1%2Ffirepick-delta%2Fwiki%2FEMC01&x=0&y=0'><img src='http://upload.wikimedia.org/wikipedia/commons/4/45/FireBOM.JPG' height=20px/></a>
 > **@Requires**
-> * http://www.digikey.com/product-detail/en/AT90USB1287-AU/AT90USB1287-AU-ND/1010019
+
