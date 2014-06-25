@@ -1,5 +1,10 @@
 <a href="https://github.com/firepick1/FirePick/wiki/Status"><img src="https://github.com/firepick1/FirePick/wiki/prototype.png"></a>
 
+#### Master Spreadsheet
+NOTE: The spreadsheet linked is the most up-to-date source of info until we have time to get this wiki page updated to match it.  You may not have access to this spreadsheet if you're not part of the official HaD FPD team.
+https://docs.google.com/spreadsheets/d/1C8N2AF3YvxBIjGV2p9kEHpT_lvgWlrrlwfGayoD33NE/edit?usp=sharing
+
+
 #### 4-Axis Motion Controller Board [[Team-Hack-a-Day-2014]]
 
 * **Power Input:** +(TBD)V via TBD connector
