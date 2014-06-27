@@ -3,6 +3,8 @@
 ### Bill of Materials <a href='http://165.225.149.255:8080/firebom/rest/build?url=https%3A%2F%2Fgithub.com%2Ffirepick1%2Ffirepick-delta%2Fwiki%2FEPIB&x=29&y=12'><img src='http://upload.wikimedia.org/wikipedia/commons/4/45/FireBOM.JPG' height=20px/></a>
 > **@Sources**
 > * http://www.adafruit.com/products/998
+> * http://www.amazon.com/RASPBERRY-MODEL-756-8308-Raspberry-Pi/dp/B009SQQF9C
+> * http://www.amazon.com/Raspberry-Pi-Model-Latest-VERSION/dp/B008PT4GGC
 
 ### Assembly <img src="../../FirePick/wiki/stable.png"/> 
 

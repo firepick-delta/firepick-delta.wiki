@@ -20,6 +20,9 @@ Here are some pictures taken with the lens unscrewed by different amounts. The p
 > **@Sources**
 > * http://www.adafruit.com/products/1367
 > * https://www.sparkfun.com/products/11868
+> * http://www.amazon.com/Raspberry-5MP-Camera-Board-Module/dp/B00E1GGE40
+> * http://www.makershed.com/Raspberry_Pi_Camera_Module_p/mkrpi3.htm
+> * http://www.seeedstudio.com/depot/Raspberry-Pi-Camera-Module-p-1659.html
 
 ### Assembly
 * [Install RPi camera](https://www.modmypi.com/blog/installing-the-raspberry-pi-camera-board)

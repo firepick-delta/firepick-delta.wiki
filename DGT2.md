@@ -4,3 +4,4 @@
 > **@Sources:**
 > * http://www.adafruit.com/products/1184 mm(1/1164)
 > * http://www.amazon.com/Meters-pitch-wide-Timing-printer/dp/B00F2IQNX8 mm(1/5000)
+> * http://www.robotdigg.com/product/48/760mm-380-Teeth-Closed-loop-6mm-Width-GT2-Belt mm(1/760)
