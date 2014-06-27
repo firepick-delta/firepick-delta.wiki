@@ -1,6 +1,9 @@
 <a href="https://github.com/firepick1/FirePick/wiki/Status"><img src="https://github.com/firepick1/FirePick/wiki/planned.png"></a>
 
-### Motion Controller Board 3-Axis
+### Motion Controller Board 4-Axis
+
+### Objective
+* FirePick Delta Compatible Motor Controller 
 
 ##### Finished
 
@@ -26,8 +29,7 @@
 
 
 ### Team
- * Neil Jansen - Requirements
- * Christian Lerche - Engineering
- * Dayton Pid - Engineering
+ * Dayton Pid - Lead
+ * Neil Jansen - FPD MC Requirements
  * Karl Lew - Gopher
 

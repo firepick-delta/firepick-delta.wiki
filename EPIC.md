@@ -16,7 +16,7 @@ Here are some pictures taken with the lens unscrewed by different amounts. The p
 <a href="http://upload.wikimedia.org/wikipedia/commons/4/41/Raspberry_Pi_Camera_%28Macro%29.jpg"><img src="http://upload.wikimedia.org/wikipedia/commons/4/41/Raspberry_Pi_Camera_%28Macro%29.jpg" height=200px></a>
 
 
-### Bill of Materials <a href='http://165.225.149.255:8080/firebom/rest/build?url=https%3A%2F%2Fgithub.com%2Ffirepick1%2FFirePick%2Fwiki%2FEPIC&x=-514&y=-24'><img src='http://upload.wikimedia.org/wikipedia/commons/4/45/FireBOM.JPG' height=20px/></a>
+### Bill of Materials <a href='http://165.225.149.255:8080/firebom/rest/build?url=https%3A%2F%2Fgithub.com%2Ffirepick1%2Ffirepick-delta%2Fwiki%2FEPIC&x=-514&y=-24'><img src='http://upload.wikimedia.org/wikipedia/commons/4/45/FireBOM.JPG' height=20px/></a>
 > **@Sources**
 > * http://www.adafruit.com/products/1367
 > * https://www.sparkfun.com/products/11868

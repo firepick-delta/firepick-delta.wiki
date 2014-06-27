@@ -1,7 +1,7 @@
 #### Overview
 Although it is possible to rely on CAT5 cable to establish your Raspberry Pi network connection, the extra tangle of wire will soon prove annoying. The instructions on this page will help you set up Raspberry Pi to have either wired or wireless network connection.
 
-#### Bill of Materials <a href='http://localhost/firebom/rest/build?url=https%3A%2F%2Fgithub.com%2Ffirepick1%2FFirePick%2Fwiki%2FRPI%3AWIFI&x=58&y=11'><img src='http://upload.wikimedia.org/wikipedia/commons/4/45/FireBOM.JPG' height=20px/></a>
+#### Bill of Materials <a href='http://localhost/firebom/rest/build?url=https%3A%2F%2Fgithub.com%2Ffirepick1%2Ffirepick-delta%2Fwiki%2FRPI%3AWIFI&x=58&y=11'><img src='http://upload.wikimedia.org/wikipedia/commons/4/45/FireBOM.JPG' height=20px/></a>
 > **@Requires**
 > * Wi-Fi USB adapter (e.g. [Edimax USB](http://www.amazon.com/Edimax-EW-7811Un-Wireless-Adapter-Wizard/dp/B003MTTJOY))
 > * Powered USB hub for Raspberry Pi (e.g., [Plugable](http://www.amazon.com/Plugable-Port-Speed-Power-Adapter/dp/B003Z4G3I6))

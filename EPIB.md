@@ -1,6 +1,6 @@
 ## Raspberry Pi model B <a href=".index" title="index">...</a>
 
-### Bill of Materials <a href='http://165.225.149.255:8080/firebom/rest/build?url=https%3A%2F%2Fgithub.com%2Ffirepick1%2FFirePick%2Fwiki%2FEPIB&x=29&y=12'><img src='http://upload.wikimedia.org/wikipedia/commons/4/45/FireBOM.JPG' height=20px/></a>
+### Bill of Materials <a href='http://165.225.149.255:8080/firebom/rest/build?url=https%3A%2F%2Fgithub.com%2Ffirepick1%2Ffirepick-delta%2Fwiki%2FEPIB&x=29&y=12'><img src='http://upload.wikimedia.org/wikipedia/commons/4/45/FireBOM.JPG' height=20px/></a>
 > **@Sources**
 > * http://www.adafruit.com/products/998
 
