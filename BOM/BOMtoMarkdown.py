@@ -28,16 +28,17 @@ for row in reader:
                 else:
                     print u"\u2022" + header[colnum] + ": " + col # Print unicode bullet (U+2022) for dot, and right arrow (U+2514)
                     partDescription = row[2]
+                    url = row[10]
                     print u'\u2514' + 'Description: ' + partDescription
                     print u'\u2514' + 'Assembly Dependencies: \n'
                     filename = mdPath + col + '.md' # Give the md file the same name as the part number with mdPath
                     # Formatting section
-                    fileDict = { 'description' : partDescription, 'fireBOM' : fireBOM , 'part' : col }
+                    fileDict = { 'description' : partDescription, 'fireBOM' : fireBOM , 'part' : col , 'source' : url}
                     mdTemplate = """\
 ## {description} <a href=".index" title="index">..</a>\n\
 ### Bill of Materials <a href="{fireBOM}{part}"><img src="http://upload.wikimedia.org/wikipedia/commons/4/45/FireBOM.JPG" height=20px/></a>\n\
-> **@Sources:**\
-"""
+> **@Sources:**\n\
+> * {source}"""
                     mdFile = mdTemplate.format(**fileDict)
 #                   mdHeader1 = '## ' + partDescription + '<a href=".index" title="index">...</a>\n'
 #                   mdHeader2 = '### Bill of Materials <a href="' + fireBOM + col + '"></a>'
