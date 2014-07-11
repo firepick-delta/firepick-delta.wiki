@@ -40,9 +40,6 @@ for row in reader:
 > **@Sources:**\n\
 > * {source}"""
                     mdFile = mdTemplate.format(**fileDict)
-#                   mdHeader1 = '## ' + partDescription + '<a href=".index" title="index">...</a>\n'
-#                   mdHeader2 = '### Bill of Materials <a href="' + fireBOM + col + '"></a>'
-#                   mdBody1 = """> **@Sources:**"""
                     fh = open(filename, 'w')
                     fh.write(mdFile)
             colnum += 1
