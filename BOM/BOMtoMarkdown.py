@@ -1,4 +1,4 @@
-#!usr/bin/python
+#!/usr/bin/python
 # Inputs: FireBOM CSV File with one column header 'Part Identifier' and 'Part Dependencies'
 # Outputs: Github markdown files readable by FireBOM
 # Copyright (c) 2014-2015
