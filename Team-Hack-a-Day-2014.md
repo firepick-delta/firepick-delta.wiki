@@ -69,8 +69,9 @@ NOTE: Items in **BOLD **are hard deadlines.  Non-bolded items are the proposed d
 ### Team
  * [[Neil Jansen]] Official Team Captain.  FirePick Delta Project Lead
  * [[Karl Lew]] Software Lead
+ * [[Christian Lerche]] Electrical Engineering Lead (Sch/Layout)
  * [[Dayton Pid]] Engineering 
- * [[Christian Lerche]] Engineering 
+ * [[Thomas Kilbride]] Engineering, Linux Guru
 
 NOTE: If you are not listed on the Hackaday project page -- [link](hackaday.io/project/963-%24300-Pick-and-Place-%2F-3D-printer), then you are not on the team.  Also, be aware that per Rules, Section 8, i: 
 > After September 29, 2014, the membership of a team may not be changed.
