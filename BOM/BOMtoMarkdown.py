@@ -32,11 +32,18 @@ for row in reader:
                     print u'\u2514' + 'Assembly Dependencies: \n'
                     filename = mdPath + col + '.md' # Give the md file the same name as the part number with mdPath
                     # Formatting section
-                    mdHeader1 = '## ' + partDescription + '<a href=".index" title="index">...</a>\n'
-                    mdHeader2 = '### Bill of Materials <a href="' + fireBOM + col + '"><img src="http://upload.wikimedia.org/wikipedia/commons/4/45/FireBOM.JPG" height=20px/></a>'
-                    fh = open(filename, 'a')
-                    fh.write(mdHeader1)
-                    fh.write(mdHeader2)
+                    fileDict = { 'description' : partDescription, 'fireBOM' : fireBOM , 'part' : col }
+                    mdTemplate = """\
+## {description} <a href=".index" title="index">..</a>\n\
+### Bill of Materials <a href="{fireBOM}{part}"><img src="http://upload.wikimedia.org/wikipedia/commons/4/45/FireBOM.JPG" height=20px/></a>\n\
+> **@Sources:**\
+"""
+                    mdFile = mdTemplate.format(**fileDict)
+#                   mdHeader1 = '## ' + partDescription + '<a href=".index" title="index">...</a>\n'
+#                   mdHeader2 = '### Bill of Materials <a href="' + fireBOM + col + '"></a>'
+#                   mdBody1 = """> **@Sources:**"""
+                    fh = open(filename, 'w')
+                    fh.write(mdFile)
             colnum += 1
     rownum += 1
 
