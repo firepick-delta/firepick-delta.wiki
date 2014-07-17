@@ -7,7 +7,9 @@ We shall simulate the "FirePick Delta Hacker/Developer Edition" geometry below.
 Shamelessly borrowed from this page: [Trossen Robotics - Delta robot kinematics](http://forums.trossenrobotics.com/tutorials/introduction-129/delta-robot-kinematics-3276/)
 
 ## Delta Simulation Program
-Was written in Labview 2011 Student Edition.  Unfortunately this is a proprietary and very expensive development environment, so until I have time to re-write it in something more Open-Source friendly, it probably won't be released.
+<a href="http://firepick1.github.io/firerest/html/delta/">WebGL FirePick Delta Simulation</a>
+
+The original simulation was written in Labview 2011 Student Edition.  Unfortunately this is a proprietary and very expensive development environment, so until I have time to re-write it in something more Open-Source friendly, it probably won't be released.
 
 ## Input Requirements
 * Z work area (mm) = >100mm
