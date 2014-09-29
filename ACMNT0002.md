@@ -1,7 +1,4 @@
-<!--0.1/Assembly/ACMNT0002/Fri, 26 Sep 2014 00:34:41 +0000/active-->
-#### Auto front feeder cover tape mount (2)
-
-
+<!--0.1/Assembly/ACMNT0002/Mon, 29 Sep 2014 07:02:48 +0000/active-->
 > #####**@Requires**
 > * [3D1101](3D1101) Feeder - Auto front feeder cover tape mount (0) 
 > * [3D1005](3D1005) Feeder - Tape - Takeup spool holder (0) 
@@ -12,5 +9,6 @@
 > * [FSET-M3-4L](FSET-M3-4L)   (2) 
 > * [DRSM-M5-27L](DRSM-M5-27L)   (1) 
 > * [AC08S](AC08S) Cover tape spool (1) 
+
 <!--0.1 end auto-generation-->
 ---

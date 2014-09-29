@@ -1,7 +1,5 @@
-<!--0.1/Part/MMIR01/Fri, 26 Sep 2014 00:34:41 +0000/active-->
-#### 57mm dia (1)
-
-
+<!--0.1/Part/MMIR01/Mon, 29 Sep 2014 07:02:48 +0000/active-->
 > #####**@Constituent**
+
 <!--0.1 end auto-generation-->
 ---

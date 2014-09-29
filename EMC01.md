@@ -1,4 +1,5 @@
-<!--0.1/Assembly/EMC01/Fri, 26 Sep 2014 00:34:41 +0000/active-->
+<!--0.1/Assembly/EMC01/Mon, 29 Sep 2014 07:02:44 +0000/active-->
+[[images/EMC01.png]]
 ####   (1)
 
 
@@ -10,5 +11,6 @@
 > * [EL-MOLEX-MINIFIT-RA-6POS](EL-MOLEX-MINIFIT-RA-6POS)   (1) 
 > * [EL-963216-2000-AR-PR](EL-963216-2000-AR-PR)   (4) 
 > * [EL-STEPSTICK](EL-STEPSTICK)   (3) 
+
 <!--0.1 end auto-generation-->
 ---
