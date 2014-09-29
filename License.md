@@ -1,0 +1,3 @@
+Unless otherwise noted, all designs presented on www.firepick.org or here on [github.com/firepick1/FirePick](https://github.com/firepick1/FirePick/wiki) are licensed for use under a [CCA-SA3.0 Unported License](http://creativecommons.org/licenses/by-sa/3.0/deed.en_US).
+
+FirePick part designs belong to their respective owners. This means that you can independently design a FirePick-compatible part, patent it and sell it for use in FirePick and retain all rights to your design. The designs that are licensed here on www.firepick.org under a  [CCA-SA3.0 Unported License](http://creativecommons.org/licenses/by-sa/3.0/deed.en_US) are designs that show how individual FirePick parts fit together to constitute FirePick.

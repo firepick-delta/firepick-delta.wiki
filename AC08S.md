@@ -1,4 +1,4 @@
-<!--0.1/Assembly/AC08S/Mon, 29 Sep 2014 03:48:04 +0000/active-->
+<!--0.1/Assembly/AC08S/Fri, 26 Sep 2014 00:34:41 +0000/active-->
 #### Cover tape spool (14)
 
 
@@ -8,6 +8,5 @@
 > * [FSET-M3-6L-SOFT](FSET-M3-6L-SOFT)   (1) 
 > * [FNUT-M3](FNUT-M3)   (4) 
 > * [FFLT-M3-8L](FFLT-M3-8L)   (3) 
-
 <!--0.1 end auto-generation-->
 ---
