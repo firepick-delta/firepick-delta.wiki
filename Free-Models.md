@@ -1,4 +1,4 @@
-<!--0.1/Assembly/Free-Models/Mon, 29 Sep 2014 07:02:47 +0000/active-->
+<!--0.1/Assembly/Free-Models/Wed, 01 Oct 2014 14:13:50 +0000/active-->
 > #####**@Requires**
 > * [EL-USB2](EL-USB2)   (1) 
 > * [EL-USB](EL-USB)   (1) 
