@@ -1,4 +1,8 @@
-<!--0.1/Assembly/ACMNT0001/Thu, 02 Oct 2014 11:35:12 +0000/active-->
+<!--0.1/Assembly/ACMNT0001/Thu, 02 Oct 2014 22:15:29 +0000/active-->
+[[images/ACMNT0001_SCH.png]]
+####   (6)
+
+
 > #####**@Requires**
 > * [3D1000](3D1000) Feeder - Frame mount (0) 
 > * [MMAG01](MMAG01) 0.5 dia x 0.375L (1) 

@@ -1,4 +1,8 @@
-<!--0.1/Assembly/ACMNT0002/Thu, 02 Oct 2014 11:35:12 +0000/active-->
+<!--0.1/Assembly/ACMNT0002/Thu, 02 Oct 2014 22:15:29 +0000/active-->
+[[images/ACMNT0002_SCH.png]]
+#### Auto front feeder cover tape mount (2)
+
+
 > #####**@Requires**
 > * [3D1101](3D1101) Feeder - Auto front feeder cover tape mount (0) 
 > * [3D1005](3D1005) Feeder - Tape - Takeup spool holder (0) 

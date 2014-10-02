@@ -1,4 +1,8 @@
-<!--0.1/Assembly/AC08S/Thu, 02 Oct 2014 11:35:12 +0000/active-->
+<!--0.1/Assembly/AC08S/Thu, 02 Oct 2014 22:15:29 +0000/active-->
+[[images/AC08S_SCH.png]]
+#### Cover tape spool (14)
+
+
 > #####**@Requires**
 > * [3D1008](3D1008) Feeder - Tape - Takeup spool (0) 
 > * [3D1007](3D1007) Feeder - Tape - Takeup spool lip (0) 
