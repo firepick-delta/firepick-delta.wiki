@@ -1,4 +1,4 @@
-<!--0.1/Assembly/ERPIHAT01/Wed, 01 Oct 2014 14:13:50 +0000/active-->
+<!--0.1/Assembly/ERPIHAT01/Thu, 02 Oct 2014 11:35:12 +0000/active-->
 > #####**@Requires**
 > * [PCB007](PCB007) Raspberry Pi Model B Plus HAT (1) 
 > * [EL-SAMTEC-HLE-120-02-F-DV-BE](EL-SAMTEC-HLE-120-02-F-DV-BE)   (1) 
