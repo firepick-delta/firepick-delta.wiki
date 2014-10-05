@@ -1,4 +1,4 @@
-<!--0.1/Assembly/ACMNT0002/Sun, 05 Oct 2014 02:52:26 +0000/active-->
+<!--0.1/Assembly/ACMNT0002/Sun, 05 Oct 2014 03:31:21 +0000/active-->
 [[images/ACMNT0002_SCH.png]]
 #### Auto front feeder cover tape mount (2)
 
