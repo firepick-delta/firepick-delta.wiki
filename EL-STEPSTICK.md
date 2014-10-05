@@ -1,5 +1,6 @@
-<!--0.1/Part/EL-STEPSTICK/Thu, 02 Oct 2014 22:15:29 +0000/active-->
-> #####**@Constituent**
+<!--0.1/Part/EL-STEPSTICK/Sun, 05 Oct 2014 02:20:42 +0000/active-->
+> #####**@Source**
+> * http://www.robotdigg.com/product/120/A4988-stepper-driver
 
 <!--0.1 end auto-generation-->
 ---
