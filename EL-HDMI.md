@@ -1,4 +1,4 @@
-<!--0.1/Assembly/EL-HDMI/Sun, 05 Oct 2014 03:31:21 +0000/active-->
+<!--0.1/Assembly/EL-HDMI/Sun, 05 Oct 2014 10:11:18 +0000/active-->
 [[images/EL-HDMI_SCH.png]]
 ####   (2)
 
