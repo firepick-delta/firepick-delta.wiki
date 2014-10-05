@@ -1,4 +1,4 @@
-<!--0.1/Assembly/AC08S/Sun, 05 Oct 2014 02:20:42 +0000/active-->
+<!--0.1/Assembly/AC08S/Sun, 05 Oct 2014 02:52:26 +0000/active-->
 [[images/AC08S_SCH.png]]
 #### Cover tape spool (14)
 

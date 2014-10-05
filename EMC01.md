@@ -1,4 +1,4 @@
-<!--0.1/Assembly/EMC01/Sun, 05 Oct 2014 02:20:42 +0000/active-->
+<!--0.1/Assembly/EMC01/Sun, 05 Oct 2014 02:52:26 +0000/active-->
 > #####**@Requires**
 > * [PCB001](PCB001) EMC01 motion controller board (1) 
 > * [EL-IC-TQFP44](EL-IC-TQFP44)   (1) 
