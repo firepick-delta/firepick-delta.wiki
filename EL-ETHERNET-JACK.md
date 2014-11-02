@@ -1,4 +1,4 @@
-<!--0.1/Assembly/EL-ETHERNET-JACK/Sun, 05 Oct 2014 10:11:18 +0000/active-->
+<!--0.1/Assembly/EL-ETHERNET-JACK/Sun, 02 Nov 2014 23:36:00 +0000/active-->
 [[images/EL-ETHERNET-JACK_SCH.png]]
 ####   (1)
 
